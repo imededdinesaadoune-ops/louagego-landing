@@ -1,0 +1,15 @@
+{
+  "name": "LouageGo — Le louage, simplifié",
+  "short_name": "LouageGo",
+  "description": "Réservez votre place en louage partout en Tunisie. 8 places, prix affiché = prix payé, réservation gratuite.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071014",
+  "theme_color": "#071014",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
